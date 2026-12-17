@@ -356,38 +356,38 @@ PermissionsModule.prototype.canExceedMaxItemsPerUser = function (actor) {
 
 PermissionsModule.prototype.loadUnregistered = function () {
     var perms = {
-        seeplaylist: 3,
-        playlistadd: 3,      // Add video to the playlist
-        playlistnext: 3,
-        playlistmove: 3,      // Move a video on the playlist
-        playlistdelete: 3,    // Delete a video from the playlist
-        playlistjump: 3,      // Start a different video on the playlist
-        playlistaddlist: 3,   // Add a list of videos to the playlist
-        oplaylistadd: 3,     // Same as above, but for open (unlocked) playlist
-        oplaylistnext: 3,
-        oplaylistmove: 3,
-        oplaylistdelete: 3,
-        oplaylistjump: 3,
-        oplaylistaddlist: 3,
-        playlistaddcustom: 3, // Add custom embed to the playlist
-        playlistaddlive: 3,   // Add a livestream to the playlist
-        exceedmaxlength: 3,   // Add a video longer than the maximum length set
-        addnontemp: 3,        // Add a permanent video to the playlist
-        settemp: 3,           // Toggle temporary status of a playlist item
-        playlistshuffle: 3,   // Shuffle the playlist
-        playlistclear: 3,     // Clear the playlist
-        pollctl: 3,           // Open/close polls
-        pollvote: 3,         // Vote in polls
-        viewhiddenpoll: 3,  // View results of hidden polls
-        voteskip: 3,         // Vote to skip the current video
-        viewvoteskip: 3,    // View voteskip results
-        playlistlock: 3,      // Lock/unlock the playlist
-        leaderctl: 3,         // Give/take leader
-        drink: 3,             // Use the /d command
-        chat: 3,              // Send chat messages
-        chatclear: 3,         // Use the /clear command
-        exceedmaxitems: 3,    // Exceed max items per user
-        deletefromchannellib: 3
+        seeplaylist: 5,
+        playlistadd: 5,      // Add video to the playlist
+        playlistnext: 5,
+        playlistmove: 5,      // Move a video on the playlist
+        playlistdelete: 5,    // Delete a video from the playlist
+        playlistjump: 5,      // Start a different video on the playlist
+        playlistaddlist: 5,   // Add a list of videos to the playlist
+        oplaylistadd: 5,     // Same as above, but for open (unlocked) playlist
+        oplaylistnext: 5,
+        oplaylistmove: 5,
+        oplaylistdelete: 5,
+        oplaylistjump: 5,
+        oplaylistaddlist: 5,
+        playlistaddcustom: 5, // Add custom embed to the playlist
+        playlistaddlive: 5,   // Add a livestream to the playlist
+        exceedmaxlength: 5,   // Add a video longer than the maximum length set
+        addnontemp: 5,        // Add a permanent video to the playlist
+        settemp: 5,           // Toggle temporary status of a playlist item
+        playlistshuffle: 5,   // Shuffle the playlist
+        playlistclear: 5,     // Clear the playlist
+        pollctl: 5,           // Open/close polls
+        pollvote: 5,         // Vote in polls
+        viewhiddenpoll: 5,  // View results of hidden polls
+        voteskip: 5,         // Vote to skip the current video
+        viewvoteskip: 5,    // View voteskip results
+        playlistlock: 5,      // Lock/unlock the playlist
+        leaderctl: 5,         // Give/take leader
+        drink: 5,             // Use the /d command
+        chat: 5,              // Send chat messages
+        chatclear: 5,         // Use the /clear command
+        exceedmaxitems: 5,    // Exceed max items per user
+        deletefromchannellib: 5
     };
 
     for (var key in perms) {
