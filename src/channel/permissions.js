@@ -343,7 +343,7 @@ PermissionsModule.prototype.canSetPermissions = function (actor) {
         actor = actor.account;
     }
 
-    return actor.effectiveRank >= 3;
+    return actor.effectiveRank >= 6;
 };
 
 PermissionsModule.prototype.canUncache = function (actor) {
