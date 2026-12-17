@@ -38,7 +38,7 @@ const DEFAULT_PERMISSIONS = {
     emoteimport: 3,           // Import emote list
     playlistlock: 2,          // Lock/unlock the playlist
     leaderctl: 2,             // Give/take leader
-    drink: 1.5,               // Use the /d command
+    drink: 3,               // Use the /d command
     chat: 0,                  // Send chat messages
     chatclear: 2,             // Use the /clear command
     exceedmaxitems: 2,        // Exceed maximum items per user limit
@@ -356,38 +356,38 @@ PermissionsModule.prototype.canExceedMaxItemsPerUser = function (actor) {
 
 PermissionsModule.prototype.loadUnregistered = function () {
     var perms = {
-        seeplaylist: -1,
-        playlistadd: -1,      // Add video to the playlist
-        playlistnext: 0,
-        playlistmove: 0,      // Move a video on the playlist
-        playlistdelete: 0,    // Delete a video from the playlist
-        playlistjump: 0,      // Start a different video on the playlist
-        playlistaddlist: 0,   // Add a list of videos to the playlist
-        oplaylistadd: -1,     // Same as above, but for open (unlocked) playlist
-        oplaylistnext: 0,
-        oplaylistmove: 0,
-        oplaylistdelete: 0,
-        oplaylistjump: 0,
-        oplaylistaddlist: 0,
-        playlistaddcustom: 0, // Add custom embed to the playlist
-        playlistaddlive: 0,   // Add a livestream to the playlist
-        exceedmaxlength: 0,   // Add a video longer than the maximum length set
-        addnontemp: 0,        // Add a permanent video to the playlist
-        settemp: 0,           // Toggle temporary status of a playlist item
-        playlistshuffle: 0,   // Shuffle the playlist
-        playlistclear: 0,     // Clear the playlist
-        pollctl: 0,           // Open/close polls
-        pollvote: -1,         // Vote in polls
-        viewhiddenpoll: 1.5,  // View results of hidden polls
-        voteskip: -1,         // Vote to skip the current video
-        viewvoteskip: 1.5,    // View voteskip results
-        playlistlock: 2,      // Lock/unlock the playlist
-        leaderctl: 0,         // Give/take leader
-        drink: 0,             // Use the /d command
-        chat: 0,              // Send chat messages
-        chatclear: 2,         // Use the /clear command
-        exceedmaxitems: 2,    // Exceed max items per user
-        deletefromchannellib: 2
+        seeplaylist: 3,
+        playlistadd: 3,      // Add video to the playlist
+        playlistnext: 3,
+        playlistmove: 3,      // Move a video on the playlist
+        playlistdelete: 3,    // Delete a video from the playlist
+        playlistjump: 3,      // Start a different video on the playlist
+        playlistaddlist: 3,   // Add a list of videos to the playlist
+        oplaylistadd: 3,     // Same as above, but for open (unlocked) playlist
+        oplaylistnext: 3,
+        oplaylistmove: 3,
+        oplaylistdelete: 3,
+        oplaylistjump: 3,
+        oplaylistaddlist: 3,
+        playlistaddcustom: 3, // Add custom embed to the playlist
+        playlistaddlive: 3,   // Add a livestream to the playlist
+        exceedmaxlength: 3,   // Add a video longer than the maximum length set
+        addnontemp: 3,        // Add a permanent video to the playlist
+        settemp: 3,           // Toggle temporary status of a playlist item
+        playlistshuffle: 3,   // Shuffle the playlist
+        playlistclear: 3,     // Clear the playlist
+        pollctl: 3,           // Open/close polls
+        pollvote: 3,         // Vote in polls
+        viewhiddenpoll: 3,  // View results of hidden polls
+        voteskip: 3,         // Vote to skip the current video
+        viewvoteskip: 3,    // View voteskip results
+        playlistlock: 3,      // Lock/unlock the playlist
+        leaderctl: 3,         // Give/take leader
+        drink: 3,             // Use the /d command
+        chat: 3,              // Send chat messages
+        chatclear: 3,         // Use the /clear command
+        exceedmaxitems: 3,    // Exceed max items per user
+        deletefromchannellib: 3
     };
 
     for (var key in perms) {
