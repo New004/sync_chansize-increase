@@ -2027,7 +2027,7 @@ function genPermissionsEditor() {
     makeOption("View voteskip results", "viewvoteskip", standard, CHANNEL.perms.viewvoteskip+"");
 
     addDivider("Moderation");
-    makeOption("Assign/Remove leader", "leaderctl", noanon, CHANNEL.perms.leaderctl+"");
+    makeOption("Assign/Remove leader", "leaderctl", modplus, CHANNEL.perms.leaderctl+"");
     makeOption("Mute users", "mute", modleader, CHANNEL.perms.mute+"");
     makeOption("Kick users", "kick", modleader, CHANNEL.perms.kick+"");
     makeOption("Ban users", "ban", modplus, CHANNEL.perms.ban+"");
