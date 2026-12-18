@@ -319,7 +319,7 @@ PermissionsModule.prototype.canSetOptions = function (actor) {
         actor = actor.account;
     }
 
-    return actor.effectiveRank >= 5;
+    return actor.effectiveRank >= 4;
 };
 
 PermissionsModule.prototype.canSetCSS = function (actor) {
@@ -327,7 +327,7 @@ PermissionsModule.prototype.canSetCSS = function (actor) {
         actor = actor.account;
     }
 
-    return actor.effectiveRank >= 5;
+    return actor.effectiveRank >= 4;
 };
 
 PermissionsModule.prototype.canSetJS = function (actor) {
@@ -335,7 +335,7 @@ PermissionsModule.prototype.canSetJS = function (actor) {
         actor = actor.account;
     }
 
-    return actor.effectiveRank >= 5;
+    return actor.effectiveRank >= 4;
 };
 
 PermissionsModule.prototype.canSetPermissions = function (actor) {
@@ -343,7 +343,7 @@ PermissionsModule.prototype.canSetPermissions = function (actor) {
         actor = actor.account;
     }
 
-    return actor.effectiveRank >= 5;
+    return actor.effectiveRank >= 4;
 };
 
 PermissionsModule.prototype.canUncache = function (actor) {
