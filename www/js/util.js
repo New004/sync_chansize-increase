@@ -1985,6 +1985,7 @@ function genPermissionsEditor() {
     ];
 
     var modplus = [
+        ["Registered"   , "1"],
         ["Moderator"    , "2"],
         ["Channel Admin", "3"],
         ["Nobody"       , "1000000"]
